@@ -40,7 +40,7 @@
 
 **Files:**
 - Create: `public/assets/time-adventure-reward.png` if generated art is suitable.
-- Reference: generated concept path under `/Users/kimhongnyeon/.codex/generated_images/...`
+- Reference: generated concept path under `~/.codex/generated_images/...`
 
 - [ ] **Step 1: Generate a UI concept**
 
@@ -280,7 +280,7 @@ Remove temporary screenshots, Playwright logs, and scratch files before final re
 
 ## Implementation Record
 
-- UI concept image: `/Users/kimhongnyeon/.codex/generated_images/019dc706-ae4a-7ea0-ac0b-52fc42941366/ig_04a870781d0f3a520169ed5b46bc9c8191a325454edadab2e2.png`
-- Supporting reward/map asset source: `/Users/kimhongnyeon/.codex/generated_images/019dc706-ae4a-7ea0-ac0b-52fc42941366/ig_04a870781d0f3a520169ed5b8866e8819199821ae41f428baf.png`
+- UI concept image: `~/.codex/generated_images/019dc706-ae4a-7ea0-ac0b-52fc42941366/ig_04a870781d0f3a520169ed5b46bc9c8191a325454edadab2e2.png`
+- Supporting reward/map asset source: `~/.codex/generated_images/019dc706-ae4a-7ea0-ac0b-52fc42941366/ig_04a870781d0f3a520169ed5b8866e8819199821ae41f428baf.png`
 - App asset copy: `public/assets/time-adventure-reward.png`
 - Verification: `npm test` passed with 21 tests, `npm run build` passed, Playwright verified desktop drag from `03:00` to `04:15`, correct-answer feedback, star score increase to `30`, reward chest opening, and mobile layout without horizontal page overflow.
